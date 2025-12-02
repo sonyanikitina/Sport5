@@ -1,0 +1,27 @@
+﻿<Window x:Class="УП_5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:УП_5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button Content="Регистрация" HorizontalAlignment="Center" Margin="0,367,0,0" VerticalAlignment="Top" Click="Button_Click" FontFamily="Comic Sans MS" Background="#FF498C51" Height="36" Width="148"/>
+        <Button Content="Войти" HorizontalAlignment="Center" Margin="0,309,0,0" VerticalAlignment="Top" Click="Button_Click" FontFamily="Comic Sans MS" Background="#FF498C51" Height="36" Width="148"/>
+        <Image Margin="2,8,683,316" Source="/logo.png" Stretch="Fill" RenderTransformOrigin="0.5,0.5">
+            <Image.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform Angle="12.991"/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Image.RenderTransform>
+        </Image>
+        <Label Content="Спортивные товары" HorizontalAlignment="Left" Height="55" Margin="120,24,0,0" VerticalAlignment="Top" Width="508" Background="White" FontFamily="Comic Sans MS" FontSize="24" Foreground="#FF76E383"/>
+        <TextBox HorizontalAlignment="Left" Margin="281,159,0,0" TextWrapping="Wrap" Text="Логин&#xD;&#xA;" VerticalAlignment="Top" Width="215" Height="22"/>
+        <TextBox HorizontalAlignment="Left" Margin="281,0,0,0" TextWrapping="Wrap" Text="Пароль" VerticalAlignment="Center" Width="215" Height="22" TextChanged="TextBox_TextChanged"/>
+
+    </Grid>
+</Window>
